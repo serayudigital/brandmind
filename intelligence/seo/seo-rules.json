@@ -1,0 +1,10 @@
+{
+  "layer": "seo",
+  "question": "How is the brand found and correctly attributed in search?",
+  "rules": [
+    "Name spellable from hearing so branded search lands home",
+    "Category descriptor present where buyers search generically",
+    "Old names and domains redirect on a published schedule",
+    "No keyword stuffing in names, taglines or titles"
+  ]
+}

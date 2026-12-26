@@ -1,0 +1,30 @@
+{
+  "families": [
+    {
+      "example_shape": "Counts reconciled by Friday",
+      "id": "outcome",
+      "shape": "The checkable result, with its moment"
+    },
+    {
+      "example_shape": "Inventory counts for two-warehouse distributors",
+      "id": "audience",
+      "shape": "Who it is for, named plainly"
+    },
+    {
+      "example_shape": "Reconciliation without the spreadsheet ritual",
+      "id": "method",
+      "shape": "How it works, when the method is the difference"
+    },
+    {
+      "example_shape": "End the Friday recount",
+      "id": "enemy",
+      "shape": "The habit or situation it replaces"
+    },
+    {
+      "example_shape": "Stock reconciliation software",
+      "id": "plain_descriptor",
+      "shape": "Category words buyers search for"
+    }
+  ],
+  "note": "Tagline and name families, not formulas. A family earns its place from the team's own memory, attribution and phone tests in shared/templates/hook-bank.md."
+}

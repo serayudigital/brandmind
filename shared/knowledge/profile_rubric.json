@@ -1,0 +1,30 @@
+{
+  "criteria": [
+    {
+      "id": "clarity",
+      "question": "Can a stranger say what this is and who it is for?",
+      "weight": 20
+    },
+    {
+      "id": "distinctiveness",
+      "question": "Is it attributable without the name, against the category shelf?",
+      "weight": 25
+    },
+    {
+      "id": "sayability",
+      "question": "Heard once, can it be spelled, searched and repeated?",
+      "weight": 20
+    },
+    {
+      "id": "credibility",
+      "question": "Does every claim have consented, dated proof?",
+      "weight": 20
+    },
+    {
+      "id": "room_to_grow",
+      "question": "Does it survive the next three plausible offers?",
+      "weight": 15
+    }
+  ],
+  "note": "Weights sum to 100. A rubric for judging a brand direction before it ships, not a recognition model."
+}

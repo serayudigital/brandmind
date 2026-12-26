@@ -1,0 +1,10 @@
+{
+  "layer": "performance",
+  "question": "How are brand counts read without inventing benchmarks?",
+  "rules": [
+    "Fixed question and sample frame, or the baseline resets",
+    "Unaided association before aided recognition",
+    "Counts with sample sizes and dates; small samples named small",
+    "Perception paired with behaviour before claiming business effect"
+  ]
+}

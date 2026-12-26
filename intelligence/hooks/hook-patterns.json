@@ -1,0 +1,11 @@
+{
+  "families_file": "shared/knowledge/hooks.json",
+  "layer": "hooks",
+  "question": "What must a name or tagline carry to travel alone?",
+  "rules": [
+    "Sayable and spellable after one hearing",
+    "Promise the experience can pay",
+    "Distinct against the category shelf, not just clever",
+    "No competitor could sign it without changing a word"
+  ]
+}

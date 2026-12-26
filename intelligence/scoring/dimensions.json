@@ -1,0 +1,167 @@
+{
+  "dimensions": [
+    {
+      "components": [
+        {
+          "criterion": "Category named in words buyers already use.",
+          "id": "category_clear",
+          "weight": 35
+        },
+        {
+          "criterion": "Audience named on evidence, not demographics alone.",
+          "id": "audience_named",
+          "weight": 35
+        },
+        {
+          "criterion": "Promise stated plainly enough to repeat after one hearing.",
+          "id": "promise_plain",
+          "weight": 30
+        }
+      ],
+      "id": "clarity",
+      "name": "Clarity",
+      "summary": "Category, audience and promise a stranger can repeat.",
+      "weight": 15
+    },
+    {
+      "components": [
+        {
+          "criterion": "The difference is checkable, not an adjective.",
+          "id": "difference_checkable",
+          "weight": 40
+        },
+        {
+          "criterion": "Distinctive assets named: colour, shape, phrase or format to own.",
+          "id": "codes_ownable",
+          "weight": 35
+        },
+        {
+          "criterion": "Real alternatives and category codes read honestly.",
+          "id": "competitor_gap",
+          "weight": 25
+        }
+      ],
+      "id": "distinctiveness",
+      "name": "Distinctiveness",
+      "summary": "Attributable against the category shelf, not just different.",
+      "weight": 20
+    },
+    {
+      "components": [
+        {
+          "criterion": "Problem and outcome in the audience's own words.",
+          "id": "audience_words",
+          "weight": 40
+        },
+        {
+          "criterion": "Fits the moment and surface where it will be met.",
+          "id": "moment_fit",
+          "weight": 35
+        },
+        {
+          "criterion": "Who this is not for is stated, so the wrong reader can leave.",
+          "id": "not_for",
+          "weight": 25
+        }
+      ],
+      "id": "relevance",
+      "name": "Relevance",
+      "summary": "The right audience, in their words, at their moment.",
+      "weight": 15
+    },
+    {
+      "components": [
+        {
+          "criterion": "Distinctive assets applied as the guidelines specify.",
+          "id": "identity_consistent",
+          "weight": 35
+        },
+        {
+          "criterion": "Voice principles followed, never-say lines respected.",
+          "id": "voice_consistent",
+          "weight": 35
+        },
+        {
+          "criterion": "This touchpoint keeps the promise the advertising made.",
+          "id": "touchpoint_aligned",
+          "weight": 30
+        }
+      ],
+      "id": "consistency",
+      "name": "Consistency",
+      "summary": "Identity, voice and touchpoints telling one story.",
+      "weight": 15
+    },
+    {
+      "components": [
+        {
+          "criterion": "Customers, logos and results are consented and dated.",
+          "id": "proof_consented",
+          "weight": 40
+        },
+        {
+          "criterion": "Every claim checkable; limits named before signup.",
+          "id": "claims_true",
+          "weight": 30
+        },
+        {
+          "criterion": "Sponsored, paid or affiliate interest disclosed in place.",
+          "id": "disclosure",
+          "weight": 30
+        }
+      ],
+      "id": "credibility",
+      "name": "Credibility",
+      "summary": "Proof consented, claims true, interests disclosed.",
+      "weight": 15
+    },
+    {
+      "components": [
+        {
+          "criterion": "Experience described matches what customers actually get.",
+          "id": "experience_keeps_promise",
+          "weight": 40
+        },
+        {
+          "criterion": "Price, effort and terms to start are visible.",
+          "id": "friction_named",
+          "weight": 30
+        },
+        {
+          "criterion": "When it goes wrong, remedy and next update are named.",
+          "id": "recovery_path",
+          "weight": 30
+        }
+      ],
+      "id": "experience",
+      "name": "Experience",
+      "summary": "The promise survives contact with billing, support and exit.",
+      "weight": 10
+    },
+    {
+      "components": [
+        {
+          "criterion": "Compared to the team's own baseline, dated.",
+          "id": "baseline_own",
+          "weight": 40
+        },
+        {
+          "criterion": "The metric decides something named.",
+          "id": "metric_decision",
+          "weight": 35
+        },
+        {
+          "criterion": "Sample size stated; small samples named small.",
+          "id": "sample_honest",
+          "weight": 25
+        }
+      ],
+      "id": "measurement",
+      "name": "Measurement",
+      "summary": "Baseline own, metric tied to a decision, sample honest.",
+      "weight": 10
+    }
+  ],
+  "note": "Weights sum to 100 across dimensions and inside each dimension. Scores estimate quality against written criteria; they do not predict recognition, loyalty or sales.",
+  "version": 1
+}

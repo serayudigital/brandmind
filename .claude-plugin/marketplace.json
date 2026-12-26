@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "description": "Open-source AI agent skills by Serayu Digital",
+  "name": "serayu-mind",
+  "owner": {
+    "name": "Serayu Digital",
+    "url": "https://github.com/serayudigital"
+  },
+  "plugins": [
+    {
+      "category": "productivity",
+      "description": "Branding intelligence and agent skills: a brand-memory-backed orchestrator, seven-dimension scoring, perception research, strategy, naming, identity, voice, architecture, guidelines, touchpoints, rebranding, crisis response and honest measurement, with a quality control pipeline.",
+      "homepage": "https://github.com/serayudigital/brandmind",
+      "name": "brandmind",
+      "source": "./"
+    }
+  ]
+}

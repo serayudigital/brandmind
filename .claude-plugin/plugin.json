@@ -1,0 +1,26 @@
+{
+  "author": {
+    "name": "Serayu Digital",
+    "url": "https://github.com/serayudigital"
+  },
+  "description": "Branding intelligence and agent skills for Claude: a brand-memory-backed orchestrator, seven-dimension scoring for clarity, distinctiveness, consistency and credibility, perception research, strategy and positioning, naming and taglines, visual identity briefs, tone of voice, brand architecture, guidelines, touchpoint experience, rebranding, crisis response and honest brand measurement, with a quality control pipeline that runs before anything ships.",
+  "homepage": "https://github.com/serayudigital/brandmind",
+  "keywords": [
+    "branding",
+    "brand-strategy",
+    "positioning",
+    "naming",
+    "visual-identity",
+    "tone-of-voice",
+    "brand-guidelines",
+    "rebranding",
+    "personal-branding",
+    "brand-measurement",
+    "reputation",
+    "scoring"
+  ],
+  "license": "MIT",
+  "name": "brandmind",
+  "repository": "https://github.com/serayudigital/brandmind",
+  "version": "1.0.0"
+}

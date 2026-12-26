@@ -1,0 +1,10 @@
+{
+  "layer": "trends",
+  "question": "Which category signals may the team act on?",
+  "rules": [
+    "Signals observed in own customers, support and sales calls first",
+    "Category codes re-read by hand before identity decisions",
+    "Fashion in identity decays; distinctive assets are kept longer than trends",
+    "No scraping, no bought trend reports presented as own evidence"
+  ]
+}
